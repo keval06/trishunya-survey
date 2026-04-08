@@ -1,3 +1,10 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-accent: #f97316;
+}
+
+body {
+  @apply bg-white text-gray-800;
+}
